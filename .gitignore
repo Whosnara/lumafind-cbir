@@ -1,0 +1,10 @@
+laravel-cbir/.env
+laravel-cbir/.env.*
+!laravel-cbir/.env.example
+laravel-cbir/vendor/
+laravel-cbir/node_modules/
+laravel-cbir/public/storage/
+python-cbir/venv/
+python-cbir/.venv/
+python-cbir/__pycache__/
+*.py[cod]
